@@ -1,0 +1,17 @@
+{
+  "_note": "SIMULATED DATA. Drift fixture: the editor renamed the fund but the SEO name override still holds the old name, so the JSON-LD name no longer matches the page heading.",
+  "manager": {
+    "name": "Sample Asset Management (simulated)"
+  },
+  "funds": [
+    {
+      "slug": "sample-global-equity",
+      "name": "Sample Global Equity Fund",
+      "seoName": "Sample World Equity Fund",
+      "description": "Invests in shares of companies listed in developed and emerging markets. Simulated example for a demo page.",
+      "assetClass": "Equity",
+      "ongoingCharges": "0.65% a year (simulated)",
+      "baseCurrency": "GBP"
+    }
+  ]
+}

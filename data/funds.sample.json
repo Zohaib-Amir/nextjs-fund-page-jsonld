@@ -1,0 +1,32 @@
+{
+  "_note": "SIMULATED DATA. Invented fund names and figures for a demo. No real funds, managers or ISINs.",
+  "manager": {
+    "name": "Sample Asset Management (simulated)"
+  },
+  "funds": [
+    {
+      "slug": "sample-global-equity",
+      "name": "Sample Global Equity Fund",
+      "description": "Invests in shares of companies listed in developed and emerging markets. Simulated example for a demo page.",
+      "assetClass": "Equity",
+      "ongoingCharges": "0.65% a year (simulated)",
+      "baseCurrency": "GBP"
+    },
+    {
+      "slug": "sample-bonds-and-income",
+      "name": "Sample Bonds & Income Fund",
+      "description": "Invests mainly in government and investment-grade corporate bonds. Simulated example for a demo page.",
+      "assetClass": "Fixed income",
+      "ongoingCharges": "0.40% a year (simulated)",
+      "baseCurrency": "GBP"
+    },
+    {
+      "slug": "sample-multi-asset-balanced",
+      "name": "Sample Multi-Asset Balanced Fund",
+      "description": "Holds a mix of shares, bonds and cash. Simulated example for a demo page.",
+      "assetClass": "Multi-asset",
+      "ongoingCharges": "0.55% a year (simulated)",
+      "baseCurrency": "GBP"
+    }
+  ]
+}
